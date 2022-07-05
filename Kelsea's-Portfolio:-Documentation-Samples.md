@@ -13,5 +13,5 @@ Here is my documentation.
 
 ![image alt text](https://static.scientificamerican.com/sciam/cache/file/7A715AD8-449D-4B5A-ABA2C5D92D9B5A21_source.png)
 
-1. [My topic title](#My-Topic-Title)
+1. [My topic title](#Title-of-my-document)
 2. [My topic subtitle](#subtitle)
