@@ -9,7 +9,7 @@ a. [BI Export Dataset Columns](#bi-export-dataset-columns)
 7. [Enabling the API for the Customer](#enabling-the-api-for-the-customer)  
 a. [REST API](#rest-api)  
 b. [BI EXPORT API](#bi-export-api)  
-8. [Troubleshooting Reference for BI Export API](#Troubleshooting-Reference#troubleshooting-reference-for-bi-export-api)
+8. [Troubleshooting Reference for BI Export API](#troubleshooting-reference-for-bi-export-api)
 
 # Intended Audience
 
