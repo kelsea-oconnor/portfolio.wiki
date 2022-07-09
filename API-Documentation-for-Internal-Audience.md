@@ -13,7 +13,7 @@ b. [BI EXPORT API](#bi-export-api)
 
 # Intended Audience
 
-This document is intended for use by internal Technical Support team members who are unfamiliar with APIs. It is meant to introduce the concept of APIs, details on the APIs that our platform offers, how to enable the APIs for the customer, and basic troubleshooting for the BI Export API
+This document is intended for use by internal Technical Support team members who are unfamiliar with APIs. It is meant to introduce the concept of APIs, provide details on the APIs that our platform offers, show how to enable the APIs for the customer, and give basic troubleshooting for the BI Export API
 
 # What is an API?
 
