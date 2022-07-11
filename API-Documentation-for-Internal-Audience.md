@@ -19,6 +19,8 @@ This document is intended for use by internal Technical Support team members who
 
 An API (Application Programming Interface) enables an application to fetch data from a server. The application communicates with the server via the API to let the server know what data it needs and in what form. The server then sends the requested data back to the application via the API. Requesting information via the API is known as an “API call”. 
 
+![A diagram of an API workflow. The user makes a call to the API, which interacts with the server and sends the response back to the user.](https://github.com/kelsea-oconnor/portfolio/blob/main/api-diagram.png)
+
 Here are some non-technical resources on understanding what an API is and can do, if you’re brand new to the concept:
 * [RESTful API Basics For Non-Technical Founders and Product Managers](https://medium.com/crowdbotics/api-basics-for-non-technical-founders-and-product-managers-10f34ff19b9)
 * [How to Use an API: Just the Basics](https://technologyadvice.com/blog/information-technology/how-to-use-an-api/)
