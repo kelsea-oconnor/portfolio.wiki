@@ -6,4 +6,4 @@
 * This document has been adapted from a resource I wrote for a previous role.
 
 2. [Project Manager How-To Guide](https://github.com/kelsea-oconnor/portfolio/wiki/Project-Manager-How-To-Guide)
-* This is a guide for the [Project Manager application](https://pm.gruman.co/)
+* This is a guide for the [Project Manager application](https://pm.gruman.co/).
