@@ -1,3 +1,10 @@
+# Table of Contents
+1. [What is Project Manager?](#what-is-project-manager)
+2. [Prerequisites](#prerequisites)
+3. [Creating a Task](#creating-a-task)
+4. [Editing A Task](#editing-a-task)
+5. [Attaching a File](#attaching-a-file)  
+6. [Changing the Status of a Task](#changing-the-status-of-a-task)
 
 # What is Project Manager?
 
