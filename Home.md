@@ -29,6 +29,10 @@ Release Notes
 * [Mobile App October '22 and December '22 Release Notes](https://mobileapp.help.alida.com/enus/index.html#Release%20notes)
 * [Community App April '23 Release Notes](https://mobileapp.help.alida.com/enus/index.html#Community%20App%20release%20notes)
 
+Knowledge Base Articles
+* [How do I embed a survey question in an email invitation?](https://alidasupport.zendesk.com/hc/en-us/articles/11105323078036-How-do-I-embed-a-survey-question-in-an-email-invitation-)
+* [How do I add age roll-ups to profile variables?](https://alidasupport.zendesk.com/hc/en-us/articles/10252430244756-How-do-I-add-age-roll-ups-to-profile-variables-) Note: This article was migrated from a previous knowledge base into Zendesk and shows as being authored by Lisa Wong. All migrated articles show Lisa Wong as the author. However, I wrote this article. 
+
 ### Other documentation
 1. [API Documentation for Internal Audience](https://github.com/kelsea-oconnor/portfolio/wiki/API-Documentation-for-Internal-Audience)
 * This document has been adapted from a resource I wrote for a previous role.
